@@ -1,0 +1,168 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\VikramTatu\\Documents\\Ecommerse\\vikram-project-ecommerse\\WebEcommerse\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E78E0205-ADE6-410C-B245-A00A3674E612}|WebEcommerse.csproj|c:\\users\\vikramtatu\\documents\\ecommerse\\vikram-project-ecommerse\\webecommerse\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E78E0205-ADE6-410C-B245-A00A3674E612}|WebEcommerse.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E78E0205-ADE6-410C-B245-A00A3674E612}|WebEcommerse.csproj|c:\\users\\vikramtatu\\documents\\ecommerse\\vikram-project-ecommerse\\webecommerse\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E78E0205-ADE6-410C-B245-A00A3674E612}|WebEcommerse.csproj|solutionrelative:controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E78E0205-ADE6-410C-B245-A00A3674E612}|WebEcommerse.csproj|c:\\users\\vikramtatu\\documents\\ecommerse\\vikram-project-ecommerse\\webecommerse\\services\\opensearchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E78E0205-ADE6-410C-B245-A00A3674E612}|WebEcommerse.csproj|solutionrelative:services\\opensearchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E78E0205-ADE6-410C-B245-A00A3674E612}|WebEcommerse.csproj|c:\\users\\vikramtatu\\documents\\ecommerse\\vikram-project-ecommerse\\webecommerse\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E78E0205-ADE6-410C-B245-A00A3674E612}|WebEcommerse.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E78E0205-ADE6-410C-B245-A00A3674E612}|WebEcommerse.csproj|c:\\users\\vikramtatu\\documents\\ecommerse\\vikram-project-ecommerse\\webecommerse\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E78E0205-ADE6-410C-B245-A00A3674E612}|WebEcommerse.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E78E0205-ADE6-410C-B245-A00A3674E612}|WebEcommerse.csproj|c:\\users\\vikramtatu\\documents\\ecommerse\\vikram-project-ecommerse\\webecommerse\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E78E0205-ADE6-410C-B245-A00A3674E612}|WebEcommerse.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E78E0205-ADE6-410C-B245-A00A3674E612}|WebEcommerse.csproj|c:\\users\\vikramtatu\\documents\\ecommerse\\vikram-project-ecommerse\\webecommerse\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E78E0205-ADE6-410C-B245-A00A3674E612}|WebEcommerse.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E78E0205-ADE6-410C-B245-A00A3674E612}|WebEcommerse.csproj|c:\\users\\vikramtatu\\documents\\ecommerse\\vikram-project-ecommerse\\webecommerse\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E78E0205-ADE6-410C-B245-A00A3674E612}|WebEcommerse.csproj|solutionrelative:weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E78E0205-ADE6-410C-B245-A00A3674E612}|WebEcommerse.csproj|c:\\users\\vikramtatu\\documents\\ecommerse\\vikram-project-ecommerse\\webecommerse\\controllers\\searchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E78E0205-ADE6-410C-B245-A00A3674E612}|WebEcommerse.csproj|solutionrelative:controllers\\searchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\VikramTatu\\Documents\\Ecommerse\\vikram-project-ecommerse\\WebEcommerse\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\VikramTatu\\Documents\\Ecommerse\\vikram-project-ecommerse\\WebEcommerse\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-24T07:35:01.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\VikramTatu\\Documents\\Ecommerse\\vikram-project-ecommerse\\WebEcommerse\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "C:\\Users\\VikramTatu\\Documents\\Ecommerse\\vikram-project-ecommerse\\WebEcommerse\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T04:04:36.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\VikramTatu\\Documents\\Ecommerse\\vikram-project-ecommerse\\WebEcommerse\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\VikramTatu\\Documents\\Ecommerse\\vikram-project-ecommerse\\WebEcommerse\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T03:34:42.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\VikramTatu\\Documents\\Ecommerse\\vikram-project-ecommerse\\WebEcommerse\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\VikramTatu\\Documents\\Ecommerse\\vikram-project-ecommerse\\WebEcommerse\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAUwAwAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T03:25:17.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OpenSearchService.cs",
+              "DocumentMoniker": "C:\\Users\\VikramTatu\\Documents\\Ecommerse\\vikram-project-ecommerse\\WebEcommerse\\Services\\OpenSearchService.cs",
+              "RelativeDocumentMoniker": "Services\\OpenSearchService.cs",
+              "ToolTip": "C:\\Users\\VikramTatu\\Documents\\Ecommerse\\vikram-project-ecommerse\\WebEcommerse\\Services\\OpenSearchService.cs",
+              "RelativeToolTip": "Services\\OpenSearchService.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAAAGYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T03:24:31.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\VikramTatu\\Documents\\Ecommerse\\vikram-project-ecommerse\\WebEcommerse\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\VikramTatu\\Documents\\Ecommerse\\vikram-project-ecommerse\\WebEcommerse\\WeatherForecast.cs",
+              "RelativeToolTip": "WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T07:35:03.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\VikramTatu\\Documents\\Ecommerse\\vikram-project-ecommerse\\WebEcommerse\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "C:\\Users\\VikramTatu\\Documents\\Ecommerse\\vikram-project-ecommerse\\WebEcommerse\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-24T07:35:36.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\VikramTatu\\Documents\\Ecommerse\\vikram-project-ecommerse\\WebEcommerse\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\VikramTatu\\Documents\\Ecommerse\\vikram-project-ecommerse\\WebEcommerse\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAcwBAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-24T07:35:40.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SearchController.cs",
+              "DocumentMoniker": "C:\\Users\\VikramTatu\\Documents\\Ecommerse\\vikram-project-ecommerse\\WebEcommerse\\Controllers\\SearchController.cs",
+              "RelativeDocumentMoniker": "Controllers\\SearchController.cs",
+              "ToolTip": "C:\\Users\\VikramTatu\\Documents\\Ecommerse\\vikram-project-ecommerse\\WebEcommerse\\Controllers\\SearchController.cs",
+              "RelativeToolTip": "Controllers\\SearchController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T03:24:21.441Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
